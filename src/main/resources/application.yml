@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/coop_sys_test?autoReconnect=true&failOverReadOnly=false&maxReconnects=10
+    username: root
+    password: 1234
+    hikari:
+      connection-timeout: 60000
+      validation-timeout: 3000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  servlet:
+    multipart:
+      enabled: true
+      file-size-threshold: 2KB
+      max-file-size: 2MB
+      max-request-size: 215MB
+
+jwt:
+  secret: javainuse
+  expiration: 3600000
+
+logging:
+  level:
+    org.hibernate.orm.jdbc.bind: trace
+
